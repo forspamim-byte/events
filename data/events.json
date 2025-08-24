@@ -1,0 +1,30 @@
+{
+  "events": [
+    {
+      "id": "trojmiasto-1756065310721-166-jf2vjsxwx",
+      "title": "Chopin & Friends Candlelight Concerts",
+      "date": "2025-08-31",
+      "location": "Trójmiasto",
+      "price": "Free",
+      "description": "6 sierpnia - 30 listopada 2025, godz. 19:00",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Chopin-Friends-Candlelight-Concerts-imp578969.html",
+      "parsed": "2025-08-24T19:55:10.722Z"
+    }
+  ],
+  "lastUpdate": "2025-08-24T19:55:15.798Z",
+  "sources": {
+    "trojmiasto": 1,
+    "forum": 0,
+    "baltycka": 3
+  },
+  "total": 1,
+  "filtered": {
+    "raw": 4,
+    "afterDuplicateRemoval": 4,
+    "afterDateFilter": 4,
+    "final": 1,
+    "fallbackUsed": false,
+    "fallbackCount": 0
+  }
+}

@@ -1,0 +1,197 @@
+[24.08.2025, 20:03:51] 🚀 Начинаем парсинг событий...
+[24.08.2025, 20:04:03] ✅ Парсинг завершен! Найдено 0 событий
+[24.08.2025, 20:04:03]    - Trojmiasto.pl: 0
+[24.08.2025, 20:04:03]    - Forum Gdańsk: 0
+[24.08.2025, 20:04:03]    - Galeria Bałtycka: 0
+[24.08.2025, 20:07:26] 🚀 Начинаем парсинг событий...
+[24.08.2025, 20:07:33] ✅ Парсинг завершен! Найдено 0 событий
+[24.08.2025, 20:07:33]    - Trojmiasto.pl: 0
+[24.08.2025, 20:07:33]    - Forum Gdańsk: 0
+[24.08.2025, 20:07:33]    - Galeria Bałtycka: 0
+[24.08.2025, 20:10:38] 📅 Запускаем планировщик...
+[24.08.2025, 20:10:38] ✅ Планировщик активен
+[24.08.2025, 20:10:38] 🚀 Начинаем парсинг событий...
+[24.08.2025, 20:10:46] ✅ Парсинг завершен! Найдено 0 событий
+[24.08.2025, 20:10:46]    - Trojmiasto.pl: 0
+[24.08.2025, 20:10:46]    - Forum Gdańsk: 0
+[24.08.2025, 20:10:46]    - Galeria Bałtycka: 0
+[24.08.2025, 20:21:04] 🚀 Начинаем парсинг событий...
+[24.08.2025, 20:21:13] ✅ Парсинг завершен! Найдено 0 событий
+[24.08.2025, 20:21:13]    - Trojmiasto.pl: 0
+[24.08.2025, 20:21:13]    - Forum Gdańsk: 0
+[24.08.2025, 20:21:13]    - Galeria Bałtycka: 0
+[24.08.2025, 20:21:24] 🚀 Начинаем парсинг событий...
+[24.08.2025, 20:21:30] ✅ Парсинг завершен! Найдено 0 событий
+[24.08.2025, 20:21:30]    - Trojmiasto.pl: 0
+[24.08.2025, 20:21:30]    - Forum Gdańsk: 0
+[24.08.2025, 20:21:30]    - Galeria Bałtycka: 0
+[24.08.2025, 20:22:36] 🚀 Начинаем парсинг событий...
+[24.08.2025, 20:22:43] ✅ Парсинг завершен! Найдено 0 событий
+[24.08.2025, 20:22:43]    - Trojmiasto.pl: 0
+[24.08.2025, 20:22:43]    - Forum Gdańsk: 0
+[24.08.2025, 20:22:43]    - Galeria Bałtycka: 0
+[24.08.2025, 20:53:10] 🚀 Начинаем парсинг событий...
+[24.08.2025, 20:53:12] ✅ Парсинг завершен! Найдено 6 событий
+[24.08.2025, 20:53:12]    - Trojmiasto.pl: 0
+[24.08.2025, 20:53:12]    - Forum Gdańsk: 5
+[24.08.2025, 20:53:12]    - Galeria Bałtycka: 2
+[24.08.2025, 20:55:53] 🚀 Начинаем парсинг событий...
+[24.08.2025, 20:56:00] ✅ Парсинг завершен! Найдено 0 событий
+[24.08.2025, 20:56:00]    - Trojmiasto.pl: 0
+[24.08.2025, 20:56:00]    - Forum Gdańsk: 0
+[24.08.2025, 20:56:00]    - Galeria Bałtycka: 0
+[24.08.2025, 21:00:06] 🚀 Начинаем парсинг событий...
+[24.08.2025, 21:00:07] 🔍 Filtering out technical term: EUROSPARPoniedziałek - Sobota08:00 - 22:00Niedziela handlowa 09:00 - 21:00
+[24.08.2025, 21:00:07] 🔍 Filtering out technical term: Więcej informacji
+[24.08.2025, 21:00:07] 🔍 Filtering out technical term: Karta podarunkowa
+[24.08.2025, 21:00:07] 🔍 Filtering out technical term: Zaplanuj wizytę
+[24.08.2025, 21:00:07] 🔍 Filtering out generic title: Wydarzenia
+[24.08.2025, 21:00:07] ✅ Parsing completed! Found 1 events
+[24.08.2025, 21:00:07]    - Trojmiasto.pl: 0 events
+[24.08.2025, 21:00:07]    - Forum Gdańsk: 5 events
+[24.08.2025, 21:00:07]    - Galeria Bałtycka: 2 events
+[24.08.2025, 21:00:07]    - Total raw events: 7
+[24.08.2025, 21:00:07]    - After deduplication: 6
+[24.08.2025, 21:00:07]    - Future events only: 6
+[24.08.2025, 21:00:07]    - Final relevant events: 1
+[24.08.2025, 21:06:26] 🚀 Начинаем парсинг событий...
+[24.08.2025, 21:06:29] 🔍 Filtering out informational message: EUROSPARPoniedziałek - Sobota08:00 - 22:00Niedziela handlowa 09:00 - 21:00
+[24.08.2025, 21:06:29] 🔍 Filtering out technical term: Więcej informacji
+[24.08.2025, 21:06:29] 🔍 Filtering out technical term: Karta podarunkowa
+[24.08.2025, 21:06:29] 🔍 Filtering out technical term: Zaplanuj wizytę
+[24.08.2025, 21:06:29] 🔍 Filtering out technical term: Karta podarunkowa Karta…
+[24.08.2025, 21:06:29] 🔍 Filtering out technical term: Karta podarunkowa
+[24.08.2025, 21:06:29] ✅ Parsing completed! Found 2 events
+[24.08.2025, 21:06:29]    - Trojmiasto.pl: 1 events
+[24.08.2025, 21:06:29]    - Forum Gdańsk: 5 events
+[24.08.2025, 21:06:29]    - Galeria Bałtycka: 3 events
+[24.08.2025, 21:06:29]    - Total raw events: 9
+[24.08.2025, 21:06:29]    - After deduplication: 8
+[24.08.2025, 21:06:29]    - Future events only: 8
+[24.08.2025, 21:06:29]    - Final relevant events: 2
+[24.08.2025, 21:07:17] 🚀 Начинаем парсинг событий...
+[24.08.2025, 21:07:20] 🔍 Filtering out informational message: EUROSPARPoniedziałek - Sobota08:00 - 22:00Niedziela handlowa 09:00 - 21:00
+[24.08.2025, 21:07:20] 🔍 Filtering out technical term: Więcej informacji
+[24.08.2025, 21:07:20] 🔍 Filtering out technical term: Karta podarunkowa
+[24.08.2025, 21:07:20] 🔍 Filtering out technical term: Zaplanuj wizytę
+[24.08.2025, 21:07:20] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[24.08.2025, 21:07:20] 🔍 Filtering out commercial message: Karta podarunkowa
+[24.08.2025, 21:07:20] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[24.08.2025, 21:07:20] ✅ Parsing completed! Found 1 events
+[24.08.2025, 21:07:20]    - Trojmiasto.pl: 1 events
+[24.08.2025, 21:07:20]    - Forum Gdańsk: 5 events
+[24.08.2025, 21:07:20]    - Galeria Bałtycka: 3 events
+[24.08.2025, 21:07:20]    - Total raw events: 9
+[24.08.2025, 21:07:20]    - After deduplication: 8
+[24.08.2025, 21:07:20]    - Future events only: 8
+[24.08.2025, 21:07:20]    - Final relevant events: 1
+[24.08.2025, 21:08:06] 🚀 Начинаем парсинг событий...
+[24.08.2025, 21:08:07] 🔍 Filtering out technical term: EUROSPARPoniedziałek - Sobota08:00 - 22:00Niedziela handlowa 09:00 - 21:00
+[24.08.2025, 21:08:07] 🔍 Filtering out technical term: Więcej informacji
+[24.08.2025, 21:08:07] 🔍 Filtering out technical term: Karta podarunkowa
+[24.08.2025, 21:08:07] 🔍 Filtering out technical term: Zaplanuj wizytę
+[24.08.2025, 21:08:07] 🔍 Filtering out generic title: Wydarzenia
+[24.08.2025, 21:08:07] ✅ Parsing completed! Found 2 events
+[24.08.2025, 21:08:07]    - Trojmiasto.pl: 1 events
+[24.08.2025, 21:08:07]    - Forum Gdańsk: 5 events
+[24.08.2025, 21:08:07]    - Galeria Bałtycka: 2 events
+[24.08.2025, 21:08:07]    - Total raw events: 8
+[24.08.2025, 21:08:07]    - After deduplication: 7
+[24.08.2025, 21:08:07]    - Future events only: 7
+[24.08.2025, 21:08:07]    - Final relevant events: 2
+[24.08.2025, 21:08:10] 🚀 Начинаем парсинг событий...
+[24.08.2025, 21:08:13] 🔍 Filtering out informational message: EUROSPARPoniedziałek - Sobota08:00 - 22:00Niedziela handlowa 09:00 - 21:00
+[24.08.2025, 21:08:13] 🔍 Filtering out technical term: Więcej informacji
+[24.08.2025, 21:08:13] 🔍 Filtering out technical term: Karta podarunkowa
+[24.08.2025, 21:08:13] 🔍 Filtering out technical term: Zaplanuj wizytę
+[24.08.2025, 21:08:13] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[24.08.2025, 21:08:13] 🔍 Filtering out commercial message: Karta podarunkowa
+[24.08.2025, 21:08:13] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[24.08.2025, 21:08:13] 📋 Using fallback events as no real events were found
+[24.08.2025, 21:08:13] ✅ Parsing completed! Found 6 events
+[24.08.2025, 21:08:13]    - Trojmiasto.pl: 1 events
+[24.08.2025, 21:08:13]    - Forum Gdańsk: 5 events
+[24.08.2025, 21:08:13]    - Galeria Bałtycka: 3 events
+[24.08.2025, 21:08:13]    - Total raw events: 9
+[24.08.2025, 21:08:13]    - After deduplication: 8
+[24.08.2025, 21:08:13]    - Future events only: 8
+[24.08.2025, 21:08:13]    - Final relevant events: 1
+[24.08.2025, 21:08:13]    - Added fallback events: 5
+[24.08.2025, 21:08:13]    - Total final events: 6
+[24.08.2025, 21:13:28] 🚀 Начинаем парсинг событий...
+[24.08.2025, 21:13:31] 🔍 Filtering out informational message: EUROSPARPoniedziałek - Sobota08:00 - 22:00Niedziela handlowa 09:00 - 21:00
+[24.08.2025, 21:13:31] 🔍 Filtering out technical term: Więcej informacji
+[24.08.2025, 21:13:31] 🔍 Filtering out technical term: Karta podarunkowa
+[24.08.2025, 21:13:31] 🔍 Filtering out technical term: Zaplanuj wizytę
+[24.08.2025, 21:13:31] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[24.08.2025, 21:13:31] 🔍 Filtering out commercial message: Karta podarunkowa
+[24.08.2025, 21:13:31] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[24.08.2025, 21:13:31] 📋 Using fallback events as no real events were found
+[24.08.2025, 21:13:31] ✅ Parsing completed! Found 6 events
+[24.08.2025, 21:13:31]    - Trojmiasto.pl: 1 events
+[24.08.2025, 21:13:31]    - Forum Gdańsk: 5 events
+[24.08.2025, 21:13:31]    - Galeria Bałtycka: 3 events
+[24.08.2025, 21:13:31]    - Total raw events: 9
+[24.08.2025, 21:13:31]    - After deduplication: 8
+[24.08.2025, 21:13:31]    - Future events only: 8
+[24.08.2025, 21:13:31]    - Final relevant events: 1
+[24.08.2025, 21:13:31]    - Added fallback events: 5
+[24.08.2025, 21:13:31]    - Total final events: 6
+[24.08.2025, 21:22:40] 🚀 Начинаем парсинг событий...
+[24.08.2025, 21:23:00] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[24.08.2025, 21:23:00] 🔍 Filtering out commercial message: Karta podarunkowa
+[24.08.2025, 21:23:00] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[24.08.2025, 21:23:00] 🔍 Filtering out technical term: Chopin & Friends Candlelight Concerts
+[24.08.2025, 21:23:00] ✅ Parsing completed! Found 0 real events
+[24.08.2025, 21:23:00]    - Trojmiasto.pl: 1 events
+[24.08.2025, 21:23:00]    - Forum Gdańsk: 0 events
+[24.08.2025, 21:23:00]    - Galeria Bałtycka: 3 events
+[24.08.2025, 21:23:00]    - Total raw events: 4
+[24.08.2025, 21:23:00]    - After deduplication: 4
+[24.08.2025, 21:23:00]    - Future events only: 4
+[24.08.2025, 21:23:00]    - Final relevant events: 0
+[24.08.2025, 21:23:40] 🚀 Начинаем парсинг событий...
+[24.08.2025, 21:23:45] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[24.08.2025, 21:23:45] 🔍 Filtering out commercial message: Karta podarunkowa
+[24.08.2025, 21:23:45] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[24.08.2025, 21:23:45] ✅ Parsing completed! Found 1 real events
+[24.08.2025, 21:23:45]    - Trojmiasto.pl: 1 events
+[24.08.2025, 21:23:45]    - Forum Gdańsk: 0 events
+[24.08.2025, 21:23:45]    - Galeria Bałtycka: 3 events
+[24.08.2025, 21:23:45]    - Total raw events: 4
+[24.08.2025, 21:23:45]    - After deduplication: 4
+[24.08.2025, 21:23:45]    - Future events only: 4
+[24.08.2025, 21:23:45]    - Final relevant events: 1
+[24.08.2025, 21:48:21] 🚀 Начинаем парсинг событий...
+[24.08.2025, 21:48:27] 📊 Raw events found:
+[24.08.2025, 21:48:27]    - Trojmiasto.pl: 1 events
+[24.08.2025, 21:48:27]    - Forum Gdańsk: 0 events
+[24.08.2025, 21:48:27]    - Galeria Bałtycka: 3 events
+[24.08.2025, 21:48:27] 🔍 Baltycka events found:
+[24.08.2025, 21:48:27]    1. "Karta podarunkowa Karta…" - Galeria Bałtycka
+[24.08.2025, 21:48:27]    2. "Karta podarunkowa" - Galeria Bałtycka
+[24.08.2025, 21:48:27]    3. "Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!" - Galeria Bałtycka
+[24.08.2025, 21:48:27] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[24.08.2025, 21:48:27] 🔍 Filtering out commercial message: Karta podarunkowa
+[24.08.2025, 21:48:27] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[24.08.2025, 21:48:27] 📊 Filtering results:
+[24.08.2025, 21:48:27]    - Total raw events: 4
+[24.08.2025, 21:48:27]    - After deduplication: 4
+[24.08.2025, 21:48:27]    - Future events only: 4
+[24.08.2025, 21:48:27]    - Final relevant events: 1
+[24.08.2025, 21:48:27] ⚠️ 3 events were filtered out as non-relevant
+[24.08.2025, 21:48:27] ✅ Parsing completed! Found 1 relevant events to display
+[24.08.2025, 21:48:27] 📋 Final events that will be shown:
+[24.08.2025, 21:48:27]    1. "Chopin & Friends Candlelight Concerts" (Trojmiasto.pl) - 2025-08-31
+[24.08.2025, 21:55:09] 🚀 Начинаем парсинг событий...
+[24.08.2025, 21:55:15] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[24.08.2025, 21:55:15] 🔍 Filtering out commercial message: Karta podarunkowa
+[24.08.2025, 21:55:15] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[24.08.2025, 21:55:15] ✅ Parsing completed! Found 1 real events
+[24.08.2025, 21:55:15]    - Trojmiasto.pl: 1 events
+[24.08.2025, 21:55:15]    - Forum Gdańsk: 0 events
+[24.08.2025, 21:55:15]    - Galeria Bałtycka: 3 events
+[24.08.2025, 21:55:15]    - Total raw events: 4
+[24.08.2025, 21:55:15]    - After deduplication: 4
+[24.08.2025, 21:55:15]    - Future events only: 4
+[24.08.2025, 21:55:15]    - Final relevant events: 1

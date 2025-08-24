@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gdańsk Weekend Events - Free Weekend Events</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+
+        .header p {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            text-align: center;
+            margin: 10px;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #e74c3c;
+        }
+
+        .stat-label {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        .controls {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .btn {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin: 0 10px;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+        }
+
+        .btn:disabled {
+            background: #bdc3c7;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .error-message {
+            background: rgba(231, 76, 60, 0.9);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .event-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border-left: 4px solid #e74c3c;
+        }
+
+        .event-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .event-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .event-meta {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .event-meta span {
+            background: #ecf0f1;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            color: #7f8c8d;
+        }
+
+        .event-date {
+            background: #e8f5e8 !important;
+            color: #27ae60 !important;
+            font-weight: bold;
+        }
+
+        .event-location {
+            background: #e3f2fd !important;
+            color: #1976d2 !important;
+        }
+
+        .event-price {
+            background: #fff3e0 !important;
+            color: #f57c00 !important;
+            font-weight: bold;
+        }
+
+        .event-description {
+            color: #7f8c8d;
+            line-height: 1.5;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .event-source {
+            font-size: 0.8rem;
+            color: #95a5a6;
+            border-top: 1px solid #ecf0f1;
+            padding-top: 10px;
+            margin-top: 15px;
+        }
+
+        .event-link {
+            display: inline-block;
+            background: #27ae60;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            transition: background 0.3s ease;
+        }
+
+        .event-link:hover {
+            background: #229954;
+        }
+
+        .export-btn {
+            display: inline-block;
+            background: #9b59b6;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-size: 0.8rem;
+            margin: 5px 5px 0 0;
+            cursor: pointer;
+            border: none;
+            transition: background 0.3s ease;
+        }
+
+        .export-btn:hover {
+            background: #8e44ad;
+        }
+
+        .no-events {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        .no-events h3 {
+            color: #e74c3c;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .no-events p {
+            color: #7f8c8d;
+            line-height: 1.6;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            color: #7f8c8d;
+        }
+
+        .debug-info {
+            background: rgba(52, 152, 219, 0.1);
+            border: 1px solid rgba(52, 152, 219, 0.3);
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px 0;
+            font-family: monospace;
+            font-size: 0.9rem;
+        }
+
+        .debug-info h4 {
+            color: #3498db;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .stats {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .events-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .event-meta {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎭 Gdańsk Weekend Events</h1>
+            <p>Free weekend events in Tricity (Gdańsk, Gdynia, Sopot)</p>
+
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number" id="totalEvents">-</div>
+                    <div class="stat-label">Total Events</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" id="trojmiastoCount">-</div>
+                    <div class="stat-label">Trojmiasto.pl</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" id="forumCount">-</div>
+                    <div class="stat-label">Forum Gdańsk</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" id="baltyckaCount">-</div>
+                    <div class="stat-label">Galeria Bałtycka</div>
+                </div>
+            </div>
+
+            <div id="lastUpdate" style="color: #95a5a6; font-size: 0.9rem; margin-top: 10px;">
+                Last update: -
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn" onclick="loadEvents()" id="loadBtn">🔄 Refresh Events</button>
+            <button class="btn" onclick="refreshData()" id="refreshBtn">🔄 Fetch New Data</button>
+            <button class="btn" onclick="exportAllEvents()" id="exportAllBtn">📅 Export All to Calendar</button>
+            <a href="/api/events/export.ics" class="btn" download style="text-decoration: none; display: inline-block;">📥 Download All ICS</a>
+            <button class="btn" onclick="toggleDebug()" id="debugBtn">🐛 Debug Info</button>
+        </div>
+
+        <div id="loading" class="loading" style="display: none;">
+            <div>⏳ Loading events...</div>
+        </div>
+
+        <div id="errorContainer"></div>
+        <div id="debugInfo" class="debug-info" style="display: none;"></div>
+
+        <div id="eventsContainer">
+            <!-- Events will be loaded here -->
+        </div>
+    </div>
+
+    <script>
+        let currentData = null;
+        let debugMode = false;
+
+        // Load events on page start
+        document.addEventListener('DOMContentLoaded', function() {
+            loadEvents();
+        });
+
+        async function loadEvents() {
+            const loadBtn = document.getElementById('loadBtn');
+            const loading = document.getElementById('loading');
+            const container = document.getElementById('eventsContainer');
+            const errorContainer = document.getElementById('errorContainer');
+
+            try {
+                loadBtn.disabled = true;
+                loading.style.display = 'block';
+                container.innerHTML = '';
+                errorContainer.innerHTML = '';
+
+                log('Loading events from API...');
+                const response = await fetch('/api/events');
+                log(`API response status: ${response.status}`);
+
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+
+                const data = await response.json();
+                log('Received data:', data);
+
+                currentData = data;
+                updateStats(data);
+                displayEvents(data.events || []);
+
+                if (data.lastUpdate) {
+                    document.getElementById('lastUpdate').textContent =
+                        `Last update: ${new Date(data.lastUpdate).toLocaleString('en-US')}`;
+                }
+
+            } catch (error) {
+                console.error('Error loading events:', error);
+                log('Error:', error.message);
+                showError('Failed to load events', error.message);
+            } finally {
+                loadBtn.disabled = false;
+                loading.style.display = 'none';
+            }
+        }
+
+        async function refreshData() {
+            const refreshBtn = document.getElementById('refreshBtn');
+            const loading = document.getElementById('loading');
+            const errorContainer = document.getElementById('errorContainer');
+
+            try {
+                refreshBtn.disabled = true;
+                refreshBtn.textContent = '⏳ Fetching...';
+                loading.style.display = 'block';
+                errorContainer.innerHTML = '';
+
+                log('Requesting data refresh...');
+                const response = await fetch('/api/refresh', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    }
+                });
+
+                log(`Refresh response status: ${response.status}`);
+
+                if (!response.ok) {
+                    const errorText = await response.text();
+                    throw new Error(`HTTP ${response.status}: ${errorText}`);
+                }
+
+                const result = await response.json();
+                log('Refresh result:', result);
+
+                if (result.success) {
+                    currentData = result.data;
+                    updateStats(result.data);
+                    displayEvents(result.data.events || []);
+
+                    if (result.data.lastUpdate) {
+                        document.getElementById('lastUpdate').textContent =
+                            `Last update: ${new Date(result.data.lastUpdate).toLocaleString('en-US')}`;
+                    }
+
+                    showSuccess('Data successfully refreshed!');
+                } else {
+                    throw new Error(result.error || 'Unknown error occurred');
+                }
+
+            } catch (error) {
+                console.error('Refresh error:', error);
+                log('Refresh error:', error.message);
+                showError('Failed to refresh data', error.message);
+            } finally {
+                refreshBtn.disabled = false;
+                refreshBtn.textContent = '🔄 Fetch New Data';
+                loading.style.display = 'none';
+            }
+        }
+
+        function updateStats(data) {
+            document.getElementById('totalEvents').textContent = data.total || 0;
+            document.getElementById('trojmiastoCount').textContent = data.sources?.trojmiasto || 0;
+            document.getElementById('forumCount').textContent = data.sources?.forum || 0;
+            document.getElementById('baltyckaCount').textContent = data.sources?.baltycka || 0;
+        }
+
+        function displayEvents(events) {
+            const container = document.getElementById('eventsContainer');
+
+            if (!events || events.length === 0) {
+                container.innerHTML = `
+                    <div class="no-events">
+                        <h3>📅 No Events Found</h3>
+                        <p>Currently no free weekend events are available.<br>
+                        Please check back later or click "Fetch New Data" to refresh.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const eventsGrid = document.createElement('div');
+            eventsGrid.className = 'events-grid';
+
+            events.forEach(event => {
+                const eventCard = createEventCard(event);
+                eventsGrid.appendChild(eventCard);
+            });
+
+            container.appendChild(eventsGrid);
+
+            // Add footer with information
+            const footer = document.createElement('div');
+            footer.className = 'footer';
+            footer.innerHTML = `
+                <p>🎯 Gdańsk Events Parser | Created for weekend event enthusiasts</p>
+                <p>Data sources: Trojmiasto.pl, Forum Gdańsk, Galeria Bałtycka</p>
+                <p style="margin-top: 10px; font-size: 0.8rem;">
+                    Last parser run: ${currentData?.lastUpdate ? new Date(currentData.lastUpdate).toLocaleString('en-US') : 'unknown'}
+                </p>
+            `;
+            container.appendChild(footer);
+        }
+
+        function createEventCard(event) {
+            const card = document.createElement('div');
+            card.className = 'event-card';
+
+            const date = event.date ? new Date(event.date).toLocaleDateString('en-US', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            }) : 'Date not specified';
+
+            card.innerHTML = `
+                <div class="event-title">${escapeHtml(event.title)}</div>
+                <div class="event-meta">
+                    <span class="event-date">📅 ${date}</span>
+                    <span class="event-location">📍 ${escapeHtml(event.location)}</span>
+                    <span class="event-price">💰 ${escapeHtml(event.price || 'Free')}</span>
+                </div>
+                ${event.description ? `<div class="event-description">${escapeHtml(event.description)}</div>` : ''}
+                <div class="event-source">
+                    📊 Source: ${escapeHtml(event.source)}
+                    ${event.parsed ? ` | Parsed: ${new Date(event.parsed).toLocaleString('en-US')}` : ''}
+                </div>
+                <div>
+                    ${event.url ? `<a href="${escapeHtml(event.url)}" target="_blank" class="event-link">🔗 View Details</a>` : ''}
+                    <button class="export-btn" onclick="exportSingleEvent('${event.id}')">📅 Add to Calendar</button>
+                    <a href="/api/events/${event.id}/export.ics" class="export-btn" download style="text-decoration: none;">📥 Download ICS</a>
+                </div>
+            `;
+
+            return card;
+        }
+
+        function showError(title, message) {
+            const errorContainer = document.getElementById('errorContainer');
+            errorContainer.innerHTML = `
+                <div class="error-message">
+                    <h3>❌ ${escapeHtml(title)}</h3>
+                    <p>${escapeHtml(message)}</p>
+                </div>
+            `;
+        }
+
+        function showSuccess(message) {
+            const errorContainer = document.getElementById('errorContainer');
+            errorContainer.innerHTML = `
+                <div class="error-message" style="background: rgba(39, 174, 96, 0.9);">
+                    <h3>✅ Success</h3>
+                    <p>${escapeHtml(message)}</p>
+                </div>
+            `;
+
+            // Hide success message after 3 seconds
+            setTimeout(() => {
+                errorContainer.innerHTML = '';
+            }, 3000);
+        }
+
+        function toggleDebug() {
+            debugMode = !debugMode;
+            const debugInfo = document.getElementById('debugInfo');
+            const debugBtn = document.getElementById('debugBtn');
+
+            if (debugMode) {
+                debugInfo.style.display = 'block';
+                debugBtn.textContent = '🐛 Hide Debug';
+                updateDebugInfo();
+            } else {
+                debugInfo.style.display = 'none';
+                debugBtn.textContent = '🐛 Debug Info';
+            }
+        }
+
+        function updateDebugInfo() {
+            const debugInfo = document.getElementById('debugInfo');
+            const currentUrl = window.location.origin;
+            debugInfo.innerHTML = `
+                <h4>Debug Information</h4>
+                <p><strong>Current Data:</strong></p>
+                <pre style="max-height: 300px; overflow-y: auto; background: #f8f9fa; padding: 10px; border-radius: 5px;">${JSON.stringify(currentData, null, 2)}</pre>
+
+                <p><strong>Available API Endpoints:</strong></p>
+                <div style="font-family: monospace; font-size: 0.85rem;">
+                    <p>📊 <strong>Events Data:</strong></p>
+                    <p>• <a href="/api/events" target="_blank">GET ${currentUrl}/api/events</a> - Get all events JSON</p>
+                    <p>• <a href="/api/status" target="_blank">GET ${currentUrl}/api/status</a> - API status</p>
+
+                    <p>🔄 <strong>Data Management:</strong></p>
+                    <p>• POST ${currentUrl}/api/refresh - Refresh events data</p>
+
+                    <p>📅 <strong>Calendar Export:</strong></p>
+                    <p>• <a href="/api/events/export.ics" download>GET ${currentUrl}/api/events/export.ics</a> - Export all events</p>
+                    <p>• GET ${currentUrl}/api/events/{id}/export.ics - Export single event</p>
+                </div>
+
+                <p><strong>System Info:</strong></p>
+                <p>• Browser: ${navigator.userAgent}</p>
+                <p>• Current Time: ${new Date().toISOString()}</p>
+                <p>• Debug Mode: ${debugMode ? 'ON' : 'OFF'}</p>
+                <p>• Events Count: ${currentData?.total || 0}</p>
+                <p>• Last Update: ${currentData?.lastUpdate || 'Never'}</p>
+
+                ${currentData?.filtered ? `
+                <p><strong>Filtering Statistics:</strong></p>
+                <p>• Raw events found: ${currentData.filtered.raw}</p>
+                <p>• After duplicate removal: ${currentData.filtered.afterDuplicateRemoval}</p>
+                <p>• After date filtering: ${currentData.filtered.afterDateFilter}</p>
+                <p>• Final relevant events: ${currentData.filtered.final}</p>
+                <p>• Fallback events added: ${currentData.filtered.fallbackCount || 0}</p>
+                <p>• Using fallbacks: ${currentData.filtered.fallbackUsed ? 'YES' : 'NO'}</p>
+                ` : ''}
+            `;
+        }
+
+        function log(message, data = null) {
+            if (debugMode) {
+                console.log(`[${new Date().toISOString()}] ${message}`, data || '');
+            }
+        }
+
+        function escapeHtml(text) {
+            if (!text) return '';
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // Экспорт событий в календарь
+        function exportSingleEvent(eventId) {
+            if (!currentData || !currentData.events) {
+                alert('No events data available');
+                return;
+            }
+
+            const event = currentData.events.find(e => e.id === eventId);
+            if (!event) {
+                alert('Event not found');
+                return;
+            }
+
+            const icsContent = generateICS([event]);
+            downloadICS(icsContent, `gdansk-event-${event.id}.ics`);
+        }
+
+        function exportAllEvents() {
+            if (!currentData || !currentData.events || currentData.events.length === 0) {
+                alert('No events available to export');
+                return;
+            }
+
+            const icsContent = generateICS(currentData.events);
+            downloadICS(icsContent, `gdansk-weekend-events-${new Date().toISOString().split('T')[0]}.ics`);
+        }
+
+        function generateICS(events) {
+            let icsContent = `BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gdansk Events Parser//Events Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gdansk Weekend Events
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Free weekend events in Gdansk, Gdynia, and Sopot
+`;
+
+            events.forEach(event => {
+                // Parse event date and set appropriate times
+                const eventDate = new Date(event.date + 'T10:00:00+02:00'); // Poland timezone
+                const endDate = new Date(event.date + 'T18:00:00+02:00');
+
+                // Format dates to YYYYMMDDTHHMMSS format for local time
+                const startDateTime = formatICSDateLocal(eventDate);
+                const endDateTime = formatICSDateLocal(endDate);
+                const createdDate = formatICSDate(new Date());
+
+                // Create unique UID
+                const uid = `${event.id}@gdansk-events-parser.com`;
+
+                // Clean and escape text for ICS
+                const summary = escapeICSText(event.title);
+                let description = escapeICSText(event.description || 'Free weekend event in Tricity area');
+                if (event.isFallback) {
+                    description += '\\n\\nNote: This is a suggested event. Please verify details on the official website.';
+                }
+                const location = escapeICSText(event.location);
+                const url = event.url || '';
+
+                icsContent += `BEGIN:VEVENT
+UID:${uid}
+DTSTAMP:${createdDate}
+DTSTART;TZID=Europe/Warsaw:${startDateTime}
+DTEND;TZID=Europe/Warsaw:${endDateTime}
+SUMMARY:${summary}
+DESCRIPTION:${description}${url ? '\\n\\nMore info: ' + url : ''}\\n\\nSource: ${event.source}
+LOCATION:${location}
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+CATEGORIES:Culture,Events,Free,Weekend,Gdansk,Tricity
+X-MICROSOFT-CDO-IMPORTANCE:1
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: ${summary} starts in 1 hour
+END:VALARM
+END:VEVENT
+`;
+            });
+
+            icsContent += 'END:VCALENDAR';
+            return icsContent;
+        }
+
+        function formatICSDate(date) {
+            return date.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+        }
+
+        function formatICSDateLocal(date) {
+            const year = date.getFullYear();
+            const month = String(date.getMonth() + 1).padStart(2, '0');
+            const day = String(date.getDate()).padStart(2, '0');
+            const hours = String(date.getHours()).padStart(2, '0');
+            const minutes = String(date.getMinutes()).padStart(2, '0');
+            const seconds = String(date.getSeconds()).padStart(2, '0');
+            return `${year}${month}${day}T${hours}${minutes}${seconds}`;
+        }
+
+        function escapeICSText(text) {
+            if (!text) return '';
+            return text
+                .replace(/\\/g, '\\\\')
+                .replace(/;/g, '\\;')
+                .replace(/,/g, '\\,')
+                .replace(/\n/g, '\\n')
+                .replace(/\r/g, '')
+                .substring(0, 200); // Limit length for compatibility
+        }
+
+        function downloadICS(content, filename) {
+            const blob = new Blob([content], { type: 'text/calendar;charset=utf-8' });
+            const url = window.URL.createObjectURL(blob);
+
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = filename;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            window.URL.revokeObjectURL(url);
+
+            // Show success message
+            showSuccess(`Calendar file "${filename}" downloaded successfully! You can now import it into Google Calendar, Outlook, or any other calendar app.`);
+        }
+
+        // Alternative export methods
+        function showExportOptions(eventId = null) {
+            const eventText = eventId ? 'this event' : 'all events';
+            const exportUrl = eventId ? `/api/events/${eventId}/export.ics` : '/api/events/export.ics';
+
+            const modal = document.createElement('div');
+            modal.style.cssText = `
+                position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+                background: rgba(0,0,0,0.7); z-index: 1000; display: flex;
+                align-items: center; justify-content: center;
+            `;
+
+            modal.innerHTML = `
+                <div style="background: white; padding: 30px; border-radius: 15px; max-width: 500px; text-align: center;">
+                    <h3>Export ${eventText} to Calendar</h3>
+                    <p>Choose your preferred method:</p>
+                    <div style="margin: 20px 0;">
+                        <button onclick="window.open('${exportUrl}', '_blank')" class="btn" style="margin: 5px;">📥 Download ICS File</button>
+                        <button onclick="${eventId ? `exportSingleEvent('${eventId}')` : 'exportAllEvents()'}; document.body.removeChild(this.parentElement.parentElement)" class="btn" style="margin: 5px;">📅 Generate & Download</button>
+                    </div>
+                    <p style="font-size: 0.9rem; color: #666; margin-top: 15px;">
+                        ICS files work with Google Calendar, Outlook, Apple Calendar, and most calendar apps.
+                    </p>
+                    <button onclick="document.body.removeChild(this.parentElement.parentElement)" style="background: #e74c3c; color: white; border: none; padding: 10px 20px; border-radius: 5px; margin-top: 10px; cursor: pointer;">Close</button>
+                </div>
+            `;
+
+            document.body.appendChild(modal);
+        }
+    </script>
+</body>
+</html>

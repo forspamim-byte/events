@@ -1,0 +1,19 @@
+{
+  "name": "gdansk-events-parser",
+  "version": "1.0.0",
+  "scripts": {
+    "parse": "node parser/main.js update",
+    "schedule": "node parser/main.js schedule", 
+    "server": "node server/app.js",
+    "install-deps": "npm install puppeteer cheerio axios node-cron fs-extra express cors"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "cheerio": "^1.0.0-rc.12",
+    "axios": "^1.5.0",
+    "node-cron": "^3.0.2",
+    "fs-extra": "^11.1.1",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
