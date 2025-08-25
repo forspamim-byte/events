@@ -1,29 +1,117 @@
 {
   "events": [
     {
-      "id": "trojmiasto-1756065310721-166-jf2vjsxwx",
-      "title": "Chopin & Friends Candlelight Concerts",
-      "date": "2025-08-31",
-      "location": "Trójmiasto",
+      "id": "trojmiasto-1756109640414-0-7135lwwch",
+      "title": "19. Festiwal Goldbergowski",
+      "date": "2025-08-27",
+      "location": "Gdańsk, OCEiK",
       "price": "Free",
-      "description": "6 sierpnia - 30 listopada 2025, godz. 19:00",
+      "description": "muzyka poważna, festiwal muzyczny, Planuj Tydzień",
       "source": "Trojmiasto.pl",
-      "url": "https://www.trojmiasto.pl/imprezy/Chopin-Friends-Candlelight-Concerts-imp578969.html",
-      "parsed": "2025-08-24T19:55:10.722Z"
+      "url": "https://www.trojmiasto.pl/festiwal-goldbergowski",
+      "parsed": "2025-08-25T08:14:00.414Z"
+    },
+    {
+      "id": "trojmiasto-1756109640414-1-0cgo9rysh",
+      "title": "Koncerty nad Stawem Wróbla 2025: YANA",
+      "date": "2025-08-28",
+      "location": "Gdańsk",
+      "price": "Free",
+      "description": "jazz, muzyka alternatywna, Planuj Tydzień",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Koncerty-nad-Stawem-Wrobla-2025-imp577995.html",
+      "parsed": "2025-08-25T08:14:00.414Z"
+    },
+    {
+      "id": "trojmiasto-1756109640417-15-xhwgppggh",
+      "title": "Lato na Trawie - Silent Disco",
+      "date": "2025-08-29",
+      "location": "Gdańsk, Stary Maneż",
+      "price": "Free",
+      "description": "muzyka elektroniczna",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Lato-na-Trawie-Silent-Disco-imp576533.html",
+      "parsed": "2025-08-25T08:14:00.417Z"
+    },
+    {
+      "id": "trojmiasto-1756109640415-2-bsun3bm71",
+      "title": "Koncerty nad Stawem Wróbla 2025: Andrzej Konieczny",
+      "date": "2025-09-04",
+      "location": "Gdańsk",
+      "price": "Free",
+      "description": "jazz, muzyka alternatywna, Planuj Tydzień",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Koncerty-nad-Stawem-Wrobla-2025-imp577996.html",
+      "parsed": "2025-08-25T08:14:00.415Z"
+    },
+    {
+      "id": "trojmiasto-1756109640415-4-x6or2rijs",
+      "title": "Koncerty nad Stawem Wróbla 2025: Rafał Iwański",
+      "date": "2025-09-11",
+      "location": "Gdańsk",
+      "price": "Free",
+      "description": "jazz, muzyka alternatywna, Planuj Tydzień",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Koncerty-nad-Stawem-Wrobla-2025-imp577997.html",
+      "parsed": "2025-08-25T08:14:00.415Z"
+    },
+    {
+      "id": "trojmiasto-1756109640415-5-nzhzmz99c",
+      "title": "ORGANy PLUS+ | Uwertura",
+      "date": "2025-09-11",
+      "location": "Gdańsk, Kościół Św. Trójcy",
+      "price": "Free",
+      "description": "muzyka poważna",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/ORGANy-PLUS-Uwertura-imp579804.html",
+      "parsed": "2025-08-25T08:14:00.415Z"
+    },
+    {
+      "id": "trojmiasto-1756109640417-16-8j9kyf8i6",
+      "title": "Inauguracja sezonu artystycznego 2024/2025 PFK Sopot",
+      "date": "2025-09-20",
+      "location": "Sopot, Kościół Gwiazda Morza",
+      "price": "Free",
+      "description": "muzyka poważna",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Inauguracja-sezonu-artystycznego-20242025-PFK-Sopot-imp578878.html",
+      "parsed": "2025-08-25T08:14:00.417Z"
+    },
+    {
+      "id": "trojmiasto-1756109640417-17-dt89corlk",
+      "title": "Serata Italiana | live band party",
+      "date": "2025-09-20",
+      "location": "Gdańsk, Stacja Food Hall",
+      "price": "Free",
+      "description": "clubbing / disko, pop, muzyka na żywo",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Serata-Italiana-live-band-party-imp579669.html",
+      "parsed": "2025-08-25T08:14:00.417Z"
+    },
+    {
+      "id": "trojmiasto-1756109640418-18-43wzgsalf",
+      "title": "Chór Gospel Singing Men of Texas",
+      "date": "2025-09-24",
+      "location": "Gdańsk, Filharmonia Bałtycka",
+      "price": "Free",
+      "description": "muzyka chóralna",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Chor-Gospel-Singing-Men-of-Texas-imp579553.html",
+      "parsed": "2025-08-25T08:14:00.418Z"
     }
   ],
-  "lastUpdate": "2025-08-24T19:55:15.798Z",
+  "lastUpdate": "2025-08-25T08:14:05.527Z",
   "sources": {
-    "trojmiasto": 1,
+    "trojmiasto": 10,
     "forum": 0,
     "baltycka": 3
   },
-  "total": 1,
+  "total": 9,
   "filtered": {
-    "raw": 4,
-    "afterDuplicateRemoval": 4,
-    "afterDateFilter": 4,
-    "final": 1,
+    "raw": 13,
+    "afterDuplicateRemoval": 13,
+    "afterDateFilter": 13,
+    "final": 9,
     "fallbackUsed": false,
     "fallbackCount": 0
   }

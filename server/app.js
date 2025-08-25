@@ -16,10 +16,40 @@ app.use(express.static(path.join(__dirname, "..", "frontend", "build")));
 // API маршруты
 app.get("/api/events", (req, res) => {
   try {
-    console.log("📊 Запрос на получение событий");
+    const city = req.query.city;
+    console.log(
+      `📊 Запрос на получение событий${city ? ` для города: ${city}` : ""}`,
+    );
     const data = getEvents();
-    console.log(`📊 Отправляем ${data.events?.length || 0} событий`);
-    res.json(data);
+
+    let filteredEvents = data.events || [];
+
+    // Фильтрация по городу если указан
+    if (city) {
+      const cityLower = city.toLowerCase();
+      filteredEvents = filteredEvents.filter((event) => {
+        const locationLower = (event.location || "").toLowerCase();
+        const variations = getCityVariations(cityLower);
+        return (
+          locationLower.includes(cityLower) ||
+          variations.some((variation) => locationLower.includes(variation))
+        );
+      });
+    }
+
+    const filteredData = {
+      ...data,
+      events: filteredEvents,
+      total: filteredEvents.length,
+      filtered: {
+        ...data.filtered,
+        byCity: city || null,
+        finalCount: filteredEvents.length,
+      },
+    };
+
+    console.log(`📊 Отправляем ${filteredData.events?.length || 0} событий`);
+    res.json(filteredData);
   } catch (error) {
     console.error("❌ Ошибка при получении событий:", error);
     res.status(500).json({
@@ -108,6 +138,41 @@ app.get("/api/events/:id/export.ics", (req, res) => {
   }
 });
 
+// API для получения списка доступных городов
+app.get("/api/cities", (req, res) => {
+  try {
+    const data = getEvents();
+    const cities = new Set();
+
+    (data.events || []).forEach((event) => {
+      if (event.location) {
+        const location = event.location.toLowerCase();
+        if (location.includes("gdańsk") || location.includes("gdansk")) {
+          cities.add("Gdańsk");
+        }
+        if (location.includes("gdynia")) {
+          cities.add("Gdynia");
+        }
+        if (location.includes("sopot")) {
+          cities.add("Sopot");
+        }
+      }
+    });
+
+    res.json({
+      cities: Array.from(cities).sort(),
+      total: cities.size,
+    });
+  } catch (error) {
+    console.error("❌ Ошибка при получении городов:", error);
+    res.status(500).json({
+      error: error.message,
+      cities: [],
+      total: 0,
+    });
+  }
+});
+
 // Статус API
 app.get("/api/status", (req, res) => {
   res.json({
@@ -116,6 +181,18 @@ app.get("/api/status", (req, res) => {
     version: "1.0.0",
   });
 });
+
+// Функция для получения вариаций названий городов
+function getCityVariations(city) {
+  const variations = {
+    gdansk: ["gdańsk", "gdansk"],
+    gdańsk: ["gdansk", "gdańsk"],
+    gdynia: ["gdynia"],
+    sopot: ["sopot"],
+  };
+
+  return variations[city] || [city];
+}
 
 // Функция генерации ICS контента
 function generateICS(events) {
@@ -241,7 +318,8 @@ app.use((err, req, res, next) => {
 app.listen(PORT, () => {
   console.log(`🚀 Сервер запущен на http://localhost:${PORT}`);
   console.log(`📊 API доступно на:`);
-  console.log(`   - GET  http://localhost:${PORT}/api/events`);
+  console.log(`   - GET  http://localhost:${PORT}/api/events?city=gdansk`);
+  console.log(`   - GET  http://localhost:${PORT}/api/cities`);
   console.log(`   - POST http://localhost:${PORT}/api/refresh`);
   console.log(`   - GET  http://localhost:${PORT}/api/status`);
   console.log(`   - GET  http://localhost:${PORT}/api/events/export.ics`);

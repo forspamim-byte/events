@@ -44,11 +44,40 @@
             font-size: 1.2rem;
         }
 
+        .filters {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .filter-btn:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .filter-btn.active {
+            background: #e74c3c;
+        }
+
         .stats {
             display: flex;
             justify-content: space-around;
             margin: 20px 0;
-            flex-wrap: wrap;
         }
 
         .stat {
@@ -296,6 +325,13 @@
             <h1>🎭 Gdańsk Weekend Events</h1>
             <p>Free weekend events in Tricity (Gdańsk, Gdynia, Sopot)</p>
 
+            <div class="filters">
+                <button class="filter-btn active" onclick="filterByCity('')" id="filterAll">All Cities</button>
+                <button class="filter-btn" onclick="filterByCity('gdansk')" id="filterGdansk">Gdańsk</button>
+                <button class="filter-btn" onclick="filterByCity('gdynia')" id="filterGdynia">Gdynia</button>
+                <button class="filter-btn" onclick="filterByCity('sopot')" id="filterSopot">Sopot</button>
+            </div>
+
             <div class="stats">
                 <div class="stat">
                     <div class="stat-number" id="totalEvents">-</div>
@@ -347,6 +383,27 @@
     <script>
         let currentData = null;
         let debugMode = false;
+        let currentCityFilter = '';
+
+        // Filter by city function
+        async function filterByCity(city) {
+            currentCityFilter = city;
+
+            // Update active button
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            if (city === '') {
+                document.getElementById('filterAll').classList.add('active');
+            } else if (city === 'gdansk') {
+                document.getElementById('filterGdansk').classList.add('active');
+            } else if (city === 'gdynia') {
+                document.getElementById('filterGdynia').classList.add('active');
+            } else if (city === 'sopot') {
+                document.getElementById('filterSopot').classList.add('active');
+            }
+
+            // Load filtered events
+            await loadEvents(city);
+        }
 
         // Load events on page start
         document.addEventListener('DOMContentLoaded', function() {
@@ -354,7 +411,7 @@
             loadEvents();
         });
 
-        async function loadEvents() {
+        async function loadEvents(city = currentCityFilter) {
             const loadBtn = document.getElementById('loadBtn');
             const loading = document.getElementById('loading');
             const container = document.getElementById('eventsContainer');
@@ -366,8 +423,9 @@
                 container.innerHTML = '';
                 errorContainer.innerHTML = '';
 
-                console.log('Loading events from API...');
-                const response = await fetch('/api/events');
+                console.log(`Loading events from API${city ? ` for city: ${city}` : ''}...`);
+                const url = city ? `/api/events?city=${encodeURIComponent(city)}` : '/api/events';
+                const response = await fetch(url);
                 console.log('API response status:', response.status);
 
                 if (!response.ok) {
@@ -382,8 +440,9 @@
                 displayEvents(data.events || []);
 
                 if (data.lastUpdate) {
-                    document.getElementById('lastUpdate').textContent =
-                        `Last update: ${new Date(data.lastUpdate).toLocaleString('en-US')}`;
+                    const updateText = `Last update: ${new Date(data.lastUpdate).toLocaleString('en-US')}`;
+                    const cityText = city ? ` (filtered by: ${city})` : '';
+                    document.getElementById('lastUpdate').textContent = updateText + cityText;
                 }
 
             } catch (error) {

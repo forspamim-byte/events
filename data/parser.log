@@ -195,3 +195,70 @@
 [24.08.2025, 21:55:15]    - After deduplication: 4
 [24.08.2025, 21:55:15]    - Future events only: 4
 [24.08.2025, 21:55:15]    - Final relevant events: 1
+[25.08.2025, 10:03:08] 🚀 Начинаем парсинг событий...
+[25.08.2025, 10:03:14] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[25.08.2025, 10:03:14] 🔍 Filtering out commercial message: Karta podarunkowa
+[25.08.2025, 10:03:14] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[25.08.2025, 10:03:14] ✅ Parsing completed! Found 1 real events
+[25.08.2025, 10:03:14]    - Trojmiasto.pl: 1 events
+[25.08.2025, 10:03:14]    - Forum Gdańsk: 0 events
+[25.08.2025, 10:03:14]    - Galeria Bałtycka: 3 events
+[25.08.2025, 10:03:14]    - Total raw events: 4
+[25.08.2025, 10:03:14]    - After deduplication: 4
+[25.08.2025, 10:03:14]    - Future events only: 4
+[25.08.2025, 10:03:14]    - Final relevant events: 1
+[25.08.2025, 10:12:24] 🚀 Начинаем парсинг событий...
+[25.08.2025, 10:12:31] 📊 Raw events found:
+[25.08.2025, 10:12:31]    - Trojmiasto.pl: 5 events
+[25.08.2025, 10:12:31]    - Forum Gdańsk: 0 events
+[25.08.2025, 10:12:31]    - Galeria Bałtycka: 3 events
+[25.08.2025, 10:12:31] 🔍 Baltycka events found:
+[25.08.2025, 10:12:31]    1. "Karta podarunkowa Karta…" - Galeria Bałtycka
+[25.08.2025, 10:12:31]    2. "Karta podarunkowa" - Galeria Bałtycka
+[25.08.2025, 10:12:31]    3. "Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!" - Galeria Bałtycka
+[25.08.2025, 10:12:31] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[25.08.2025, 10:12:31] 🔍 Filtering out commercial message: Karta podarunkowa
+[25.08.2025, 10:12:31] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[25.08.2025, 10:12:31] 📊 Filtering results:
+[25.08.2025, 10:12:31]    - Total raw events: 8
+[25.08.2025, 10:12:31]    - After deduplication: 8
+[25.08.2025, 10:12:31]    - Future events only: 8
+[25.08.2025, 10:12:31]    - Final relevant events: 5
+[25.08.2025, 10:12:31] ⚠️ 3 events were filtered out as non-relevant
+[25.08.2025, 10:12:31] ✅ Parsing completed! Found 5 relevant events to display
+[25.08.2025, 10:12:31] 📋 Final events that will be shown:
+[25.08.2025, 10:12:31]    1. "Koncerty (37)" (Trojmiasto.pl) - 2025-08-30
+[25.08.2025, 10:12:31]    2. "Spektakle (3)" (Trojmiasto.pl) - 2025-08-30
+[25.08.2025, 10:12:31]    3. "muzyka poważna" (Trojmiasto.pl) - 2025-08-30
+[25.08.2025, 10:12:31]    4. "festiwal muzyczny" (Trojmiasto.pl) - 2025-08-30
+[25.08.2025, 10:12:31]    5. "muzyka alternatywna" (Trojmiasto.pl) - 2025-08-30
+[25.08.2025, 10:13:59] 🚀 Начинаем парсинг событий...
+[25.08.2025, 10:14:05] 📊 Raw events found:
+[25.08.2025, 10:14:05]    - Trojmiasto.pl: 10 events
+[25.08.2025, 10:14:05]    - Forum Gdańsk: 0 events
+[25.08.2025, 10:14:05]    - Galeria Bałtycka: 3 events
+[25.08.2025, 10:14:05] 🔍 Baltycka events found:
+[25.08.2025, 10:14:05]    1. "Karta podarunkowa Karta…" - Galeria Bałtycka
+[25.08.2025, 10:14:05]    2. "Karta podarunkowa" - Galeria Bałtycka
+[25.08.2025, 10:14:05]    3. "Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!" - Galeria Bałtycka
+[25.08.2025, 10:14:05] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[25.08.2025, 10:14:05] 🔍 Filtering out commercial message: Karta podarunkowa
+[25.08.2025, 10:14:05] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[25.08.2025, 10:14:05] 🔍 Filtering out commercial message: Otwarte zawody wspinaczkowe dla dzieci i młodzieży
+[25.08.2025, 10:14:05] 📊 Filtering results:
+[25.08.2025, 10:14:05]    - Total raw events: 13
+[25.08.2025, 10:14:05]    - After deduplication: 13
+[25.08.2025, 10:14:05]    - Future events only: 13
+[25.08.2025, 10:14:05]    - Final relevant events: 9
+[25.08.2025, 10:14:05] ⚠️ 4 events were filtered out as non-relevant
+[25.08.2025, 10:14:05] ✅ Parsing completed! Found 9 relevant events to display
+[25.08.2025, 10:14:05] 📋 Final events that will be shown:
+[25.08.2025, 10:14:05]    1. "19. Festiwal Goldbergowski" (Trojmiasto.pl) - 2025-08-27
+[25.08.2025, 10:14:05]    2. "Koncerty nad Stawem Wróbla 2025: YANA" (Trojmiasto.pl) - 2025-08-28
+[25.08.2025, 10:14:05]    3. "Lato na Trawie - Silent Disco" (Trojmiasto.pl) - 2025-08-29
+[25.08.2025, 10:14:05]    4. "Koncerty nad Stawem Wróbla 2025: Andrzej Konieczny" (Trojmiasto.pl) - 2025-09-04
+[25.08.2025, 10:14:05]    5. "Koncerty nad Stawem Wróbla 2025: Rafał Iwański" (Trojmiasto.pl) - 2025-09-11
+[25.08.2025, 10:14:05]    6. "ORGANy PLUS+ | Uwertura" (Trojmiasto.pl) - 2025-09-11
+[25.08.2025, 10:14:05]    7. "Inauguracja sezonu artystycznego 2024/2025 PFK Sopot" (Trojmiasto.pl) - 2025-09-20
+[25.08.2025, 10:14:05]    8. "Serata Italiana | live band party" (Trojmiasto.pl) - 2025-09-20
+[25.08.2025, 10:14:05]    9. "Chór Gospel Singing Men of Texas" (Trojmiasto.pl) - 2025-09-24

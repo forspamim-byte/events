@@ -8,12 +8,12 @@ async function parseTrojmiastoEvents() {
   const events = [];
 
   try {
-    // URLs for weekend events with better targeting
+    // URLs for free events with targeting all three cities
     const urls = [
-      "https://imprezy.trojmiasto.pl/kalendarz-imprez/dni,weekend.html",
-      "https://imprezy.trojmiasto.pl/kalendarz-imprez/dni,sobota.html",
-      "https://imprezy.trojmiasto.pl/kalendarz-imprez/dni,niedziela.html",
-      "https://imprezy.trojmiasto.pl/kalendarz-imprez/dni,7dni.html",
+      "https://www.trojmiasto.pl/imprezy/kalendarz-imprez/dni,30dni,wstepwolny,1,o0,1.html",
+      "https://www.trojmiasto.pl/imprezy/kalendarz-imprez/dni,30dni,wstepwolny,1,o0,1,miasto,gda%C5%84sk.html",
+      "https://www.trojmiasto.pl/imprezy/kalendarz-imprez/dni,30dni,wstepwolny,1,o0,1,miasto,gdynia.html",
+      "https://www.trojmiasto.pl/imprezy/kalendarz-imprez/dni,30dni,wstepwolny,1,o0,1,miasto,sopot.html",
     ];
 
     for (const url of urls) {
@@ -36,18 +36,11 @@ async function parseTrojmiastoEvents() {
         const $ = cheerio.load(response.data);
         console.log(`📄 Received HTML: ${response.data.length} characters`);
 
-        // Look for event containers with multiple selectors
+        // Look for event containers with actual website selectors
         const eventSelectors = [
-          'div[class*="event"]',
-          'div[class*="impreza"]',
-          'div[class*="item"]',
-          "article",
-          ".list-item",
-          ".event-item",
-          ".impreza-item",
-          "div[data-event]",
-          ".calendar-event",
-          ".event-card",
+          ".event__item",
+          "div[itemscope][data-imp-types-ids]",
+          ".event__item__wrapper",
         ];
 
         let foundEvents = false;
@@ -65,123 +58,139 @@ async function parseTrojmiastoEvents() {
               try {
                 const $el = $(element);
 
-                // Extract title from various possible locations
-                const titleSelectors = [
-                  "h1",
-                  "h2",
-                  "h3",
-                  "h4",
-                  ".title",
-                  ".name",
-                  ".event-title",
-                  "a[title]",
-                  "strong",
-                ];
+                // Extract title from actual website structure
                 let title = "";
 
-                for (const titleSel of titleSelectors) {
-                  const titleEl = $el.find(titleSel).first();
-                  if (titleEl.length && titleEl.text().trim()) {
-                    title = titleEl.text().trim();
-                    break;
+                // Try to find title in the event item structure
+                const titleElement = $el.find(".event__item__title").first();
+                if (titleElement.length) {
+                  title = titleElement.text().trim();
+                }
+
+                // If no title found, try alternative selectors
+                if (!title) {
+                  const titleLink = $el
+                    .find(".event__item__title__name a")
+                    .first();
+                  if (titleLink.length) {
+                    title = titleLink.text().trim();
                   }
                 }
 
-                // Get title from link if not found
-                if (!title) {
-                  const linkTitle =
-                    $el.find("a").attr("title") || $el.find("a").text().trim();
-                  if (linkTitle && linkTitle.length > 5) title = linkTitle;
+                // Extract date information
+                let dateText = "";
+                let startDate = "";
+
+                // Try to get date from startDate attribute
+                const startDateElement = $el
+                  .find("[itemprop='startDate']")
+                  .first();
+                if (startDateElement.length) {
+                  startDate =
+                    startDateElement.attr("content") ||
+                    startDateElement.text().trim();
+                  dateText = startDateElement.text().trim();
                 }
 
-                // Extract date information
-                const dateSelectors = [
-                  ".date",
-                  ".data",
-                  "time",
-                  ".datetime",
-                  ".when",
-                  ".termin",
-                ];
-                let dateText = "";
-
-                for (const dateSel of dateSelectors) {
-                  const dateEl = $el.find(dateSel).first();
-                  if (dateEl.length) {
-                    dateText =
-                      dateEl.text().trim() || dateEl.attr("datetime") || "";
-                    if (dateText) break;
+                // If no date found, try other selectors
+                if (!dateText && !startDate) {
+                  const dateElement = $el.find(".event__item__date").first();
+                  if (dateElement.length) {
+                    dateText = dateElement.text().trim();
                   }
                 }
 
                 // Extract location
-                const locationSelectors = [
-                  ".location",
-                  ".miejsce",
-                  ".where",
-                  ".venue",
-                  ".place",
-                ];
                 let location = "Trójmiasto";
+                let city = "";
 
-                for (const locSel of locationSelectors) {
-                  const locEl = $el.find(locSel).first();
-                  if (locEl.length && locEl.text().trim()) {
-                    location = locEl.text().trim();
-                    break;
+                const locationElement = $el
+                  .find(".event__item__location")
+                  .first();
+                if (locationElement.length) {
+                  const cityElement = locationElement
+                    .find(".event__item__location__city")
+                    .first();
+                  const placeElement = locationElement
+                    .find(".event__item__location__place")
+                    .first();
+
+                  if (cityElement.length) {
+                    city = cityElement.text().trim().replace(/,$/, "");
+                  }
+                  if (placeElement.length) {
+                    const place = placeElement.text().trim();
+                    location = city ? `${city}, ${place}` : place;
+                  } else if (city) {
+                    location = city;
                   }
                 }
 
-                // Extract description - get more detailed text
+                // Extract description from event types
                 let description = "";
-                const descSelectors = [
-                  ".description",
-                  ".excerpt",
-                  ".summary",
-                  "p",
-                  ".content",
-                ];
-
-                for (const descSel of descSelectors) {
-                  const descEl = $el.find(descSel).first();
-                  if (descEl.length && descEl.text().trim()) {
-                    description = descEl.text().trim();
-                    if (description.length > 20) break;
+                const typesElements = $el.find(".event__item__types__link");
+                if (typesElements.length > 0) {
+                  const types = typesElements
+                    .map((i, el) => $(el).text().trim())
+                    .get()
+                    .filter((type) => type.length > 0)
+                    .join(", ");
+                  if (types) {
+                    description = types;
                   }
                 }
 
-                // Get full event text if no specific description
-                if (!description || description.length < 20) {
-                  const fullText = $el.text().trim();
-                  if (fullText.length > 50) {
-                    description = fullText.substring(0, 200) + "...";
-                  }
+                // Fallback to title
+                if (!description) {
+                  description = title;
                 }
 
                 // Extract URL
-                let eventUrl = $el.find("a").first().attr("href") || "";
-                if (eventUrl && !eventUrl.startsWith("http")) {
-                  eventUrl = eventUrl.startsWith("/")
-                    ? `https://imprezy.trojmiasto.pl${eventUrl}`
-                    : `https://imprezy.trojmiasto.pl/${eventUrl}`;
+                let eventUrl = "";
+                const linkElement =
+                  $el.find(".event__item__title").first() ||
+                  $el.find("a").first();
+                if (linkElement.length) {
+                  eventUrl = linkElement.attr("href") || "";
+                  if (eventUrl && !eventUrl.startsWith("http")) {
+                    eventUrl = eventUrl.startsWith("/")
+                      ? `https://www.trojmiasto.pl${eventUrl}`
+                      : `https://www.trojmiasto.pl/${eventUrl}`;
+                  }
                 }
 
                 // Check if this looks like a real event
-                if (
-                  title &&
-                  title.length > 3 &&
-                  isValidEvent(title, description)
-                ) {
-                  const parsedDate = parsePolishDate(dateText);
+                if (title && title.length > 3) {
+                  let parsedDate = null;
 
-                  // Only include weekend events in the next 2 weeks
-                  if (parsedDate && isWeekendInNext2Weeks(parsedDate)) {
+                  // Try to parse date from startDate attribute first
+                  if (startDate) {
+                    try {
+                      parsedDate = new Date(startDate);
+                      if (isNaN(parsedDate.getTime())) {
+                        parsedDate = parsePolishDate(startDate);
+                      }
+                    } catch (e) {
+                      parsedDate = parsePolishDate(startDate);
+                    }
+                  }
+
+                  // If no valid date from attribute, try parsing text
+                  if (!parsedDate && dateText) {
+                    parsedDate = parsePolishDate(dateText);
+                  }
+
+                  // Include all events in the future
+                  if (
+                    parsedDate &&
+                    parsedDate >= new Date().setHours(0, 0, 0, 0)
+                  ) {
                     const event = {
                       id: `trojmiasto-${Date.now()}-${index}-${Math.random().toString(36).substr(2, 9)}`,
                       title: cleanText(title),
-                      date: parsedDate,
+                      date: parsedDate.toISOString().split("T")[0],
                       location: cleanText(location),
-                      price: "Free", // Assuming free events for now
+                      price: "Free",
                       description: cleanText(description),
                       source: "Trojmiasto.pl",
                       url: eventUrl,
@@ -196,10 +205,10 @@ async function parseTrojmiastoEvents() {
                         existing.date === event.date,
                     );
 
-                    if (!isDuplicate) {
+                    if (!isDuplicate && isValidEvent(title, description)) {
                       events.push(event);
                       console.log(
-                        `📝 Added event: ${event.title} on ${event.date}`,
+                        `📝 Added event: ${event.title} on ${event.date} at ${event.location}`,
                       );
                     }
                   }
