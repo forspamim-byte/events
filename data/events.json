@@ -1,40 +1,18 @@
 {
   "events": [
     {
-      "id": "trojmiasto-1756109640414-0-7135lwwch",
-      "title": "19. Festiwal Goldbergowski",
-      "date": "2025-08-27",
-      "location": "Gdańsk, OCEiK",
+      "id": "trojmiasto-1756659214334-9-5tv9ktg13",
+      "title": "Muzyka Europy w kościele gdańskiej Polonii",
+      "date": "2025-08-31",
+      "location": "Gdańsk, Kościół Chrystusa Króla",
       "price": "Free",
-      "description": "muzyka poważna, festiwal muzyczny, Planuj Tydzień",
+      "description": "muzyka poważna, Planuj Tydzień",
       "source": "Trojmiasto.pl",
-      "url": "https://www.trojmiasto.pl/festiwal-goldbergowski",
-      "parsed": "2025-08-25T08:14:00.414Z"
+      "url": "https://www.trojmiasto.pl/imprezy/Muzyka-Europy-w-kosciele-gdanskiej-Polonii-imp580134.html",
+      "parsed": "2025-08-31T16:53:34.334Z"
     },
     {
-      "id": "trojmiasto-1756109640414-1-0cgo9rysh",
-      "title": "Koncerty nad Stawem Wróbla 2025: YANA",
-      "date": "2025-08-28",
-      "location": "Gdańsk",
-      "price": "Free",
-      "description": "jazz, muzyka alternatywna, Planuj Tydzień",
-      "source": "Trojmiasto.pl",
-      "url": "https://www.trojmiasto.pl/imprezy/Koncerty-nad-Stawem-Wrobla-2025-imp577995.html",
-      "parsed": "2025-08-25T08:14:00.414Z"
-    },
-    {
-      "id": "trojmiasto-1756109640417-15-xhwgppggh",
-      "title": "Lato na Trawie - Silent Disco",
-      "date": "2025-08-29",
-      "location": "Gdańsk, Stary Maneż",
-      "price": "Free",
-      "description": "muzyka elektroniczna",
-      "source": "Trojmiasto.pl",
-      "url": "https://www.trojmiasto.pl/imprezy/Lato-na-Trawie-Silent-Disco-imp576533.html",
-      "parsed": "2025-08-25T08:14:00.417Z"
-    },
-    {
-      "id": "trojmiasto-1756109640415-2-bsun3bm71",
+      "id": "trojmiasto-1756659214333-1-1bj6lo5xg",
       "title": "Koncerty nad Stawem Wróbla 2025: Andrzej Konieczny",
       "date": "2025-09-04",
       "location": "Gdańsk",
@@ -42,10 +20,76 @@
       "description": "jazz, muzyka alternatywna, Planuj Tydzień",
       "source": "Trojmiasto.pl",
       "url": "https://www.trojmiasto.pl/imprezy/Koncerty-nad-Stawem-Wrobla-2025-imp577996.html",
-      "parsed": "2025-08-25T08:14:00.415Z"
+      "parsed": "2025-08-31T16:53:34.333Z"
     },
     {
-      "id": "trojmiasto-1756109640415-4-x6or2rijs",
+      "id": "trojmiasto-1756659214335-14-ctqc4bf42",
+      "title": "Kino Dzielnicowe: Był sobie kot (10 żyć)",
+      "date": "2025-09-05",
+      "location": "Gdynia",
+      "price": "Free",
+      "description": "projekcje filmowe, kino plenerowe",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Kino-Dzielnicowe-Byl-sobie-kot-10-zyc-imp575729.html",
+      "parsed": "2025-08-31T16:53:34.335Z"
+    },
+    {
+      "id": "trojmiasto-1756659214335-15-eps2wu2nb",
+      "title": "Kino Dzielnicowe: Surfer",
+      "date": "2025-09-05",
+      "location": "Gdynia",
+      "price": "Free",
+      "description": "projekcje filmowe, kino plenerowe",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Kino-Dzielnicowe-Surfer-imp575910.html",
+      "parsed": "2025-08-31T16:53:34.335Z"
+    },
+    {
+      "id": "trojmiasto-1756659214335-16-9kb5kwv81",
+      "title": "Kino Dzielnicowe: Delfinek i ja",
+      "date": "2025-09-05",
+      "location": "Gdynia",
+      "price": "Free",
+      "description": "projekcje filmowe, kino plenerowe",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Kino-Dzielnicowe-Delfinek-i-ja-imp575919.html",
+      "parsed": "2025-08-31T16:53:34.335Z"
+    },
+    {
+      "id": "trojmiasto-1756659214335-17-5ime5248f",
+      "title": "Kino Dzielnicowe: Better man: niesamowity Robbie Williams",
+      "date": "2025-09-06",
+      "location": "Gdynia",
+      "price": "Free",
+      "description": "projekcje filmowe, kino plenerowe",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Kino-Dzielnicowe-Better-man-niesamowity-Robbie-Williams-imp575726.html",
+      "parsed": "2025-08-31T16:53:34.335Z"
+    },
+    {
+      "id": "trojmiasto-1756659214335-18-7xlcbwcjm",
+      "title": "Kino Dzielnicowe: Hitpig. Świniak zawodowiec",
+      "date": "2025-09-06",
+      "location": "Gdynia",
+      "price": "Free",
+      "description": "festiwal filmowy, kino plenerowe",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Kino-Dzielnicowe-Hitpig-Swiniak-zawodowiec-imp575738.html",
+      "parsed": "2025-08-31T16:53:34.335Z"
+    },
+    {
+      "id": "trojmiasto-1756659214335-19-4w9kwg17x",
+      "title": "Kino Dzielnicowe: Dalej jazda",
+      "date": "2025-09-06",
+      "location": "Gdynia",
+      "price": "Free",
+      "description": "projekcje filmowe, kino plenerowe",
+      "source": "Trojmiasto.pl",
+      "url": "https://www.trojmiasto.pl/imprezy/Kino-Dzielnicowe-Dalej-jazda-imp575917.html",
+      "parsed": "2025-08-31T16:53:34.335Z"
+    },
+    {
+      "id": "trojmiasto-1756659214333-3-hgsfqo5hd",
       "title": "Koncerty nad Stawem Wróbla 2025: Rafał Iwański",
       "date": "2025-09-11",
       "location": "Gdańsk",
@@ -53,10 +97,10 @@
       "description": "jazz, muzyka alternatywna, Planuj Tydzień",
       "source": "Trojmiasto.pl",
       "url": "https://www.trojmiasto.pl/imprezy/Koncerty-nad-Stawem-Wrobla-2025-imp577997.html",
-      "parsed": "2025-08-25T08:14:00.415Z"
+      "parsed": "2025-08-31T16:53:34.333Z"
     },
     {
-      "id": "trojmiasto-1756109640415-5-nzhzmz99c",
+      "id": "trojmiasto-1756659214333-4-hy974ui8z",
       "title": "ORGANy PLUS+ | Uwertura",
       "date": "2025-09-11",
       "location": "Gdańsk, Kościół Św. Trójcy",
@@ -64,10 +108,10 @@
       "description": "muzyka poważna",
       "source": "Trojmiasto.pl",
       "url": "https://www.trojmiasto.pl/imprezy/ORGANy-PLUS-Uwertura-imp579804.html",
-      "parsed": "2025-08-25T08:14:00.415Z"
+      "parsed": "2025-08-31T16:53:34.333Z"
     },
     {
-      "id": "trojmiasto-1756109640417-16-8j9kyf8i6",
+      "id": "trojmiasto-1756659214334-10-21iab6ifn",
       "title": "Inauguracja sezonu artystycznego 2024/2025 PFK Sopot",
       "date": "2025-09-20",
       "location": "Sopot, Kościół Gwiazda Morza",
@@ -75,10 +119,10 @@
       "description": "muzyka poważna",
       "source": "Trojmiasto.pl",
       "url": "https://www.trojmiasto.pl/imprezy/Inauguracja-sezonu-artystycznego-20242025-PFK-Sopot-imp578878.html",
-      "parsed": "2025-08-25T08:14:00.417Z"
+      "parsed": "2025-08-31T16:53:34.334Z"
     },
     {
-      "id": "trojmiasto-1756109640417-17-dt89corlk",
+      "id": "trojmiasto-1756659214334-11-2nqy774lm",
       "title": "Serata Italiana | live band party",
       "date": "2025-09-20",
       "location": "Gdańsk, Stacja Food Hall",
@@ -86,10 +130,10 @@
       "description": "clubbing / disko, pop, muzyka na żywo",
       "source": "Trojmiasto.pl",
       "url": "https://www.trojmiasto.pl/imprezy/Serata-Italiana-live-band-party-imp579669.html",
-      "parsed": "2025-08-25T08:14:00.417Z"
+      "parsed": "2025-08-31T16:53:34.334Z"
     },
     {
-      "id": "trojmiasto-1756109640418-18-43wzgsalf",
+      "id": "trojmiasto-1756659214334-12-0v0acg5gu",
       "title": "Chór Gospel Singing Men of Texas",
       "date": "2025-09-24",
       "location": "Gdańsk, Filharmonia Bałtycka",
@@ -97,21 +141,21 @@
       "description": "muzyka chóralna",
       "source": "Trojmiasto.pl",
       "url": "https://www.trojmiasto.pl/imprezy/Chor-Gospel-Singing-Men-of-Texas-imp579553.html",
-      "parsed": "2025-08-25T08:14:00.418Z"
+      "parsed": "2025-08-31T16:53:34.334Z"
     }
   ],
-  "lastUpdate": "2025-08-25T08:14:05.527Z",
+  "lastUpdate": "2025-08-31T16:53:39.645Z",
   "sources": {
-    "trojmiasto": 10,
+    "trojmiasto": 14,
     "forum": 0,
-    "baltycka": 3
+    "baltycka": 2
   },
-  "total": 9,
+  "total": 13,
   "filtered": {
-    "raw": 13,
-    "afterDuplicateRemoval": 13,
-    "afterDateFilter": 13,
-    "final": 9,
+    "raw": 16,
+    "afterDuplicateRemoval": 16,
+    "afterDateFilter": 16,
+    "final": 13,
     "fallbackUsed": false,
     "fallbackCount": 0
   }

@@ -262,3 +262,127 @@
 [25.08.2025, 10:14:05]    7. "Inauguracja sezonu artystycznego 2024/2025 PFK Sopot" (Trojmiasto.pl) - 2025-09-20
 [25.08.2025, 10:14:05]    8. "Serata Italiana | live band party" (Trojmiasto.pl) - 2025-09-20
 [25.08.2025, 10:14:05]    9. "Chór Gospel Singing Men of Texas" (Trojmiasto.pl) - 2025-09-24
+[25.08.2025, 18:51:21] 🚀 Начинаем парсинг событий...
+[25.08.2025, 18:51:27] 📊 Raw events found:
+[25.08.2025, 18:51:27]    - Trojmiasto.pl: 10 events
+[25.08.2025, 18:51:27]    - Forum Gdańsk: 0 events
+[25.08.2025, 18:51:27]    - Galeria Bałtycka: 3 events
+[25.08.2025, 18:51:27] 🔍 Baltycka events found:
+[25.08.2025, 18:51:27]    1. "Karta podarunkowa Karta…" - Galeria Bałtycka
+[25.08.2025, 18:51:27]    2. "Karta podarunkowa" - Galeria Bałtycka
+[25.08.2025, 18:51:27]    3. "Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!" - Galeria Bałtycka
+[25.08.2025, 18:51:27] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[25.08.2025, 18:51:27] 🔍 Filtering out commercial message: Karta podarunkowa
+[25.08.2025, 18:51:27] 🔍 Filtering out commercial message: Pakowanie do szkoły, biura, na weekend? Nowa okazja w CCC!
+[25.08.2025, 18:51:27] 🔍 Filtering out commercial message: Otwarte zawody wspinaczkowe dla dzieci i młodzieży
+[25.08.2025, 18:51:27] 📊 Filtering results:
+[25.08.2025, 18:51:27]    - Total raw events: 13
+[25.08.2025, 18:51:27]    - After deduplication: 13
+[25.08.2025, 18:51:27]    - Future events only: 13
+[25.08.2025, 18:51:27]    - Final relevant events: 9
+[25.08.2025, 18:51:27] ⚠️ 4 events were filtered out as non-relevant
+[25.08.2025, 18:51:27] ✅ Parsing completed! Found 9 relevant events to display
+[25.08.2025, 18:51:27] 📋 Final events that will be shown:
+[25.08.2025, 18:51:27]    1. "19. Festiwal Goldbergowski" (Trojmiasto.pl) - 2025-08-27
+[25.08.2025, 18:51:27]    2. "Koncerty nad Stawem Wróbla 2025: YANA" (Trojmiasto.pl) - 2025-08-28
+[25.08.2025, 18:51:27]    3. "Lato na Trawie - Silent Disco" (Trojmiasto.pl) - 2025-08-29
+[25.08.2025, 18:51:27]    4. "Koncerty nad Stawem Wróbla 2025: Andrzej Konieczny" (Trojmiasto.pl) - 2025-09-04
+[25.08.2025, 18:51:27]    5. "Koncerty nad Stawem Wróbla 2025: Rafał Iwański" (Trojmiasto.pl) - 2025-09-11
+[25.08.2025, 18:51:27]    6. "ORGANy PLUS+ | Uwertura" (Trojmiasto.pl) - 2025-09-11
+[25.08.2025, 18:51:27]    7. "Inauguracja sezonu artystycznego 2024/2025 PFK Sopot" (Trojmiasto.pl) - 2025-09-20
+[25.08.2025, 18:51:27]    8. "Serata Italiana | live band party" (Trojmiasto.pl) - 2025-09-20
+[25.08.2025, 18:51:27]    9. "Chór Gospel Singing Men of Texas" (Trojmiasto.pl) - 2025-09-24
+[31.08.2025, 10:55:19] 🚀 Начинаем парсинг событий...
+[31.08.2025, 10:55:27] 📊 Raw events found:
+[31.08.2025, 10:55:27]    - Trojmiasto.pl: 12 events
+[31.08.2025, 10:55:27]    - Forum Gdańsk: 0 events
+[31.08.2025, 10:55:27]    - Galeria Bałtycka: 2 events
+[31.08.2025, 10:55:27] 🔍 Baltycka events found:
+[31.08.2025, 10:55:27]    1. "Karta podarunkowa Karta…" - Galeria Bałtycka
+[31.08.2025, 10:55:27]    2. "Karta podarunkowa" - Galeria Bałtycka
+[31.08.2025, 10:55:27] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[31.08.2025, 10:55:27] 🔍 Filtering out commercial message: Karta podarunkowa
+[31.08.2025, 10:55:27] 🔍 Filtering out commercial message: Otwarte zawody wspinaczkowe dla dzieci i młodzieży
+[31.08.2025, 10:55:27] 📊 Filtering results:
+[31.08.2025, 10:55:27]    - Total raw events: 14
+[31.08.2025, 10:55:27]    - After deduplication: 14
+[31.08.2025, 10:55:27]    - Future events only: 14
+[31.08.2025, 10:55:27]    - Final relevant events: 11
+[31.08.2025, 10:55:27] ⚠️ 3 events were filtered out as non-relevant
+[31.08.2025, 10:55:27] ✅ Parsing completed! Found 11 relevant events to display
+[31.08.2025, 10:55:27] 📋 Final events that will be shown:
+[31.08.2025, 10:55:27]    1. "Muzyka Europy w kościele gdańskiej Polonii" (Trojmiasto.pl) - 2025-08-31
+[31.08.2025, 10:55:27]    2. "19. Festiwal Goldbergowski" (Trojmiasto.pl) - 2025-08-31
+[31.08.2025, 10:55:27]    3. "Koncerty nad Stawem Wróbla 2025: Andrzej Konieczny" (Trojmiasto.pl) - 2025-09-04
+[31.08.2025, 10:55:27]    4. "Kino Dzielnicowe: Był sobie kot (10 żyć)" (Trojmiasto.pl) - 2025-09-05
+[31.08.2025, 10:55:27]    5. "Kino Dzielnicowe: Surfer" (Trojmiasto.pl) - 2025-09-05
+[31.08.2025, 10:55:27]    6. "Kino Dzielnicowe: Delfinek i ja" (Trojmiasto.pl) - 2025-09-05
+[31.08.2025, 10:55:27]    7. "Koncerty nad Stawem Wróbla 2025: Rafał Iwański" (Trojmiasto.pl) - 2025-09-11
+[31.08.2025, 10:55:27]    8. "ORGANy PLUS+ | Uwertura" (Trojmiasto.pl) - 2025-09-11
+[31.08.2025, 10:55:27]    9. "Inauguracja sezonu artystycznego 2024/2025 PFK Sopot" (Trojmiasto.pl) - 2025-09-20
+[31.08.2025, 10:55:27]    10. "Serata Italiana | live band party" (Trojmiasto.pl) - 2025-09-20
+[31.08.2025, 10:55:27]    11. "Chór Gospel Singing Men of Texas" (Trojmiasto.pl) - 2025-09-24
+[31.08.2025, 18:11:41] 🚀 Начинаем парсинг событий...
+[31.08.2025, 18:11:47] 📊 Raw events found:
+[31.08.2025, 18:11:47]    - Trojmiasto.pl: 14 events
+[31.08.2025, 18:11:47]    - Forum Gdańsk: 0 events
+[31.08.2025, 18:11:47]    - Galeria Bałtycka: 2 events
+[31.08.2025, 18:11:47] 🔍 Baltycka events found:
+[31.08.2025, 18:11:47]    1. "Karta podarunkowa Karta…" - Galeria Bałtycka
+[31.08.2025, 18:11:47]    2. "Karta podarunkowa" - Galeria Bałtycka
+[31.08.2025, 18:11:47] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[31.08.2025, 18:11:47] 🔍 Filtering out commercial message: Karta podarunkowa
+[31.08.2025, 18:11:47] 🔍 Filtering out commercial message: Otwarte zawody wspinaczkowe dla dzieci i młodzieży
+[31.08.2025, 18:11:47] 📊 Filtering results:
+[31.08.2025, 18:11:47]    - Total raw events: 16
+[31.08.2025, 18:11:47]    - After deduplication: 16
+[31.08.2025, 18:11:47]    - Future events only: 16
+[31.08.2025, 18:11:47]    - Final relevant events: 13
+[31.08.2025, 18:11:47] ⚠️ 3 events were filtered out as non-relevant
+[31.08.2025, 18:11:47] ✅ Parsing completed! Found 13 relevant events to display
+[31.08.2025, 18:11:47] 📋 Final events that will be shown:
+[31.08.2025, 18:11:47]    1. "Muzyka Europy w kościele gdańskiej Polonii" (Trojmiasto.pl) - 2025-08-31
+[31.08.2025, 18:11:47]    2. "Koncerty nad Stawem Wróbla 2025: Andrzej Konieczny" (Trojmiasto.pl) - 2025-09-04
+[31.08.2025, 18:11:47]    3. "Kino Dzielnicowe: Był sobie kot (10 żyć)" (Trojmiasto.pl) - 2025-09-05
+[31.08.2025, 18:11:47]    4. "Kino Dzielnicowe: Surfer" (Trojmiasto.pl) - 2025-09-05
+[31.08.2025, 18:11:47]    5. "Kino Dzielnicowe: Delfinek i ja" (Trojmiasto.pl) - 2025-09-05
+[31.08.2025, 18:11:47]    6. "Kino Dzielnicowe: Better man: niesamowity Robbie Williams" (Trojmiasto.pl) - 2025-09-06
+[31.08.2025, 18:11:47]    7. "Kino Dzielnicowe: Hitpig. Świniak zawodowiec" (Trojmiasto.pl) - 2025-09-06
+[31.08.2025, 18:11:47]    8. "Kino Dzielnicowe: Dalej jazda" (Trojmiasto.pl) - 2025-09-06
+[31.08.2025, 18:11:47]    9. "Koncerty nad Stawem Wróbla 2025: Rafał Iwański" (Trojmiasto.pl) - 2025-09-11
+[31.08.2025, 18:11:47]    10. "ORGANy PLUS+ | Uwertura" (Trojmiasto.pl) - 2025-09-11
+[31.08.2025, 18:11:47]    11. "Inauguracja sezonu artystycznego 2024/2025 PFK Sopot" (Trojmiasto.pl) - 2025-09-20
+[31.08.2025, 18:11:47]    12. "Serata Italiana | live band party" (Trojmiasto.pl) - 2025-09-20
+[31.08.2025, 18:11:47]    13. "Chór Gospel Singing Men of Texas" (Trojmiasto.pl) - 2025-09-24
+[31.08.2025, 18:53:33] 🚀 Начинаем парсинг событий...
+[31.08.2025, 18:53:39] 📊 Raw events found:
+[31.08.2025, 18:53:39]    - Trojmiasto.pl: 14 events
+[31.08.2025, 18:53:39]    - Forum Gdańsk: 0 events
+[31.08.2025, 18:53:39]    - Galeria Bałtycka: 2 events
+[31.08.2025, 18:53:39] 🔍 Baltycka events found:
+[31.08.2025, 18:53:39]    1. "Karta podarunkowa Karta…" - Galeria Bałtycka
+[31.08.2025, 18:53:39]    2. "Karta podarunkowa" - Galeria Bałtycka
+[31.08.2025, 18:53:39] 🔍 Filtering out commercial message: Karta podarunkowa Karta…
+[31.08.2025, 18:53:39] 🔍 Filtering out commercial message: Karta podarunkowa
+[31.08.2025, 18:53:39] 🔍 Filtering out commercial message: Otwarte zawody wspinaczkowe dla dzieci i młodzieży
+[31.08.2025, 18:53:39] 📊 Filtering results:
+[31.08.2025, 18:53:39]    - Total raw events: 16
+[31.08.2025, 18:53:39]    - After deduplication: 16
+[31.08.2025, 18:53:39]    - Future events only: 16
+[31.08.2025, 18:53:39]    - Final relevant events: 13
+[31.08.2025, 18:53:39] ⚠️ 3 events were filtered out as non-relevant
+[31.08.2025, 18:53:39] ✅ Parsing completed! Found 13 relevant events to display
+[31.08.2025, 18:53:39] 📋 Final events that will be shown:
+[31.08.2025, 18:53:39]    1. "Muzyka Europy w kościele gdańskiej Polonii" (Trojmiasto.pl) - 2025-08-31
+[31.08.2025, 18:53:39]    2. "Koncerty nad Stawem Wróbla 2025: Andrzej Konieczny" (Trojmiasto.pl) - 2025-09-04
+[31.08.2025, 18:53:39]    3. "Kino Dzielnicowe: Był sobie kot (10 żyć)" (Trojmiasto.pl) - 2025-09-05
+[31.08.2025, 18:53:39]    4. "Kino Dzielnicowe: Surfer" (Trojmiasto.pl) - 2025-09-05
+[31.08.2025, 18:53:39]    5. "Kino Dzielnicowe: Delfinek i ja" (Trojmiasto.pl) - 2025-09-05
+[31.08.2025, 18:53:39]    6. "Kino Dzielnicowe: Better man: niesamowity Robbie Williams" (Trojmiasto.pl) - 2025-09-06
+[31.08.2025, 18:53:39]    7. "Kino Dzielnicowe: Hitpig. Świniak zawodowiec" (Trojmiasto.pl) - 2025-09-06
+[31.08.2025, 18:53:39]    8. "Kino Dzielnicowe: Dalej jazda" (Trojmiasto.pl) - 2025-09-06
+[31.08.2025, 18:53:39]    9. "Koncerty nad Stawem Wróbla 2025: Rafał Iwański" (Trojmiasto.pl) - 2025-09-11
+[31.08.2025, 18:53:39]    10. "ORGANy PLUS+ | Uwertura" (Trojmiasto.pl) - 2025-09-11
+[31.08.2025, 18:53:39]    11. "Inauguracja sezonu artystycznego 2024/2025 PFK Sopot" (Trojmiasto.pl) - 2025-09-20
+[31.08.2025, 18:53:39]    12. "Serata Italiana | live band party" (Trojmiasto.pl) - 2025-09-20
+[31.08.2025, 18:53:39]    13. "Chór Gospel Singing Men of Texas" (Trojmiasto.pl) - 2025-09-24
